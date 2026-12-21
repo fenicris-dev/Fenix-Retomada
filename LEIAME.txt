@@ -1,0 +1,5 @@
+Fênix | Retomada v1.1
+Suba o CONTEÚDO desta pasta para um repositório novo chamado Fenix-Retomada e ligue o GitHub Pages.
+index.html, manifest.json, sw.js = raiz | Icon/ = ícones | MD/ e DOC/ = manual | versoes/ = cópia com versão
+No Firebase (projeto do core) confira: e-mail/senha e Google ativados; fenicris-dev.github.io nos domínios autorizados.
+As regras do Firestore NÃO mudam.
