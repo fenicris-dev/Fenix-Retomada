@@ -1,4 +1,4 @@
-var CACHE = "fenix-retomada-v1.2";
+var CACHE = "fenix-retomada-v1.4";
 var ARQ = ["./", "index.html", "manifest.json", "Icon/Fenix_Icone_192.png", "Icon/Fenix_Icone_512.png"];
 self.addEventListener("install", function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ARQ); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener("activate", function (e) { e.waitUntil(caches.keys().then(function (k) { return Promise.all(k.filter(function (n) { return n.indexOf("fenix-retomada-") === 0 && n !== CACHE; }).map(function (n) { return caches.delete(n); })); }).then(function () { return self.clients.claim(); })); });
